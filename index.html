@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>arcade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>arcade</h1>
+      <p>Quick reflex game: hit the matching key before time expires.</p>
+
+      <section class="board">
+        <div class="target" id="target">Press Start</div>
+        <div class="time">Time: <strong id="timeLeft">30</strong>s</div>
+        <div class="score">Score: <strong id="score">0</strong></div>
+        <div class="streak">Streak: <strong id="streak">0</strong></div>
+      </section>
+
+      <div class="actions">
+        <button id="startBtn" type="button">Start</button>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
